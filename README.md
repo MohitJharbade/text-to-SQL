@@ -2,11 +2,44 @@
 
 **An AI-powered Natural Language to SQL Query Generator.**
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Text-to-SQL is a project designed to convert natural language questions into executable SQL queries using Large Language Models (LLMs).
 
 The goal is to make database interaction easier by allowing users to retrieve meaningful information without manually writing SQL queries.
 
 ## Key Features
+
+
+
+
+
+
+
+
+
+
 
 - Natural language to SQL conversion.
 - AI-powered SQL query generation.
@@ -17,6 +50,14 @@ The goal is to make database interaction easier by allowing users to retrieve me
 - Interactive web interface.
 
 ## Technology Stack
+
+
+
+
+
+
+
+
 
 | Layer | Technology |
 |---|---|
